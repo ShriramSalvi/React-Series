@@ -1,0 +1,40 @@
+
+.heading {
+    text-align: center;
+    font-size: 30px;
+    background-color: pink;
+}
+
+.Calculator{
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #2f2f2f;
+    margin: 100px auto;
+}
+
+.ip{
+    padding: 10px;
+    margin: 10px auto;
+}
+
+.btnContainer{
+    /* background-color: orange; */
+    width:150px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.btn{
+    height: 28px;
+    width: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px 10px;
+    cursor: pointer;
+}
